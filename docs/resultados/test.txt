@@ -1,0 +1,10 @@
+00:00 +0: loading /Users/joes_mac/Documents/Uni Work August-December 2026-27/COMP2850.MOBILE COMPUTING/finanzas_personales/test/store_test.dart
+00:00 +0: /Users/joes_mac/Documents/Uni Work August-December 2026-27/COMP2850.MOBILE COMPUTING/finanzas_personales/test/store_test.dart: CRUD y persistencia después de cerrar y volver a abrir Hive
+00:00 +1: /Users/joes_mac/Documents/Uni Work August-December 2026-27/COMP2850.MOBILE COMPUTING/finanzas_personales/test/store_test.dart: CRUD y persistencia después de cerrar y volver a abrir Hive
+00:00 +2: /Users/joes_mac/Documents/Uni Work August-December 2026-27/COMP2850.MOBILE COMPUTING/finanzas_personales/test/store_test.dart: CRUD y persistencia después de cerrar y volver a abrir Hive
+00:00 +3: /Users/joes_mac/Documents/Uni Work August-December 2026-27/COMP2850.MOBILE COMPUTING/finanzas_personales/test/store_test.dart: CRUD y persistencia después de cerrar y volver a abrir Hive
+00:00 +4: /Users/joes_mac/Documents/Uni Work August-December 2026-27/COMP2850.MOBILE COMPUTING/finanzas_personales/test/store_test.dart: CRUD y persistencia después de cerrar y volver a abrir Hive
+00:00 +5: /Users/joes_mac/Documents/Uni Work August-December 2026-27/COMP2850.MOBILE COMPUTING/finanzas_personales/test/widget_test.dart: Registra un gasto y permite editarlo desde el historial
+00:00 +6: /Users/joes_mac/Documents/Uni Work August-December 2026-27/COMP2850.MOBILE COMPUTING/finanzas_personales/test/widget_test.dart: Registra un gasto y permite editarlo desde el historial
+00:01 +7: /Users/joes_mac/Documents/Uni Work August-December 2026-27/COMP2850.MOBILE COMPUTING/finanzas_personales/test/widget_test.dart: El buscador conserva su texto al cambiar de pestaña
+00:01 +8: All tests passed!

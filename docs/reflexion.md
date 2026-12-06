@@ -1,0 +1,11 @@
+# Reflexión individual
+
+Joseph Nieves Rodriguez
+
+En mi solución, el estado de interfaz es lo que la pantalla necesita mientras está abierta: la pestaña, el mes seleccionado, el texto del buscador y los filtros. Vive en memoria dentro de `_HomePageState` y cambia con `setState`. Los datos persistentes son los movimientos, las categorías y los presupuestos. Esos pasan por `FinanceStore` y quedan en dos cajas de Hive. La diferencia se nota al cerrar el proceso: los filtros vuelven a su valor inicial, pero los movimientos siguen ahí.
+
+Para prevenir errores en los importes, `parseCents` revisa el texto con una expresión regular y lo convierte a centavos enteros sin pasar por `double`. Rechaza el vacío, el cero, los negativos y más de dos decimales. El repositorio vuelve a validar antes de escribir, así que la regla no depende solo del formulario. Para evitar duplicados al editar, el formulario conserva el `id` original. Si el `id` existe, el repositorio usa `put` sobre la misma clave; si es nulo, usa `add`. Además, el botón Guardar se desactiva mientras la operación está en curso.
+
+El error que trabajé estaba en el buscador del código de referencia, y lo identifiqué con ayuda de Claude al revisar el historial. Se reproduce así: escribir un texto en Historial, pasar a Inicio y regresar. El campo aparecía vacío, pero la lista seguía filtrada, porque el texto se guardaba en una variable mientras el campo se creaba de nuevo. Parecía que faltaban movimientos. La corrección fue usar un `TextEditingController` que pertenece a la página, de modo que el campo y el filtro leen el mismo valor. Para comprobarlo añadí una prueba de widgets que repite esos pasos y verifica que el texto sigue visible.
+
+Para permitir respaldo, empezaría por exportar e importar un archivo JSON con una versión de formato, ya que los movimientos ya se convierten a mapas. Para sincronizar entre dispositivos haría falta más. Las claves enteras de Hive se repetirían entre teléfonos, así que usaría identificadores únicos globales. También guardaría la fecha de última modificación y marcaría los eliminados en lugar de borrarlos, para poder resolver conflictos. Por último, añadiría cuentas y cifrado, porque la información financiera saldría del dispositivo. Como las pantallas solo conocen a `FinanceStore`, la mayor parte de ese cambio quedaría en el repositorio.

@@ -1,0 +1,2 @@
+Formatted lib/domain.dart
+Formatted 8 files (1 changed) in 0.02 seconds.
