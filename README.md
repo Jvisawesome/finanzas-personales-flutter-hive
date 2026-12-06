@@ -35,7 +35,7 @@ Aplicación móvil para registrar ingresos y gastos, consultar movimientos, defi
 ## Requisitos y plataforma probada
 
 - Flutter estable 3.35 o posterior. La versión usada está en [docs/resultados/version.txt](docs/resultados/version.txt).
-- Plataforma y dispositivo probados: PENDIENTE (modelo y versión de Android)
+- Plataforma y dispositivo probados: Samsung Galaxy Z Fold 8 (SM-F971U1), Android 17 (API 37)
 
 ## Instalación
 
