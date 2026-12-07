@@ -8,7 +8,7 @@ Aplicación móvil para registrar ingresos y gastos, consultar movimientos, defi
 
 ## Entrega
 
-- Video de presentación: PENDIENTE (enlace no listado)
+- Video de presentación: [YouTube](https://www.youtube.com/watch?v=N93yw9C7tcE)
 - Versión evaluable: [v1.0.0](https://github.com/Jvisawesome/finanzas-personales-flutter-hive/tree/v1.0.0)
 
 ## Funciones
